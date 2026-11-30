@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+*.log
+
+# Local secrets & debug tokens
+.env
+.env.*
+*debug-token*
+
+# Packaged archives
+*.zip

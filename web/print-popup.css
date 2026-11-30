@@ -1,0 +1,37 @@
+*{box-sizing:border-box}body{font-family:"Nirmala UI","Noto Sans Bengali",system-ui,sans-serif;color:#111;margin:12mm}.print-help{font:14px system-ui}.print-sheet{background:#fff}.print-title{font-size:18px;font-weight:800}.paper-warning{font-size:10px;color:#555;margin:4px 0 12px}.slips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.slip{border:1px dashed #444;padding:4mm;min-height:72mm;break-inside:avoid;overflow-wrap:anywhere}.slip-top{font-size:10px;color:#555;border-bottom:1px solid #ddd;padding-bottom:2mm}.slip-name{font-size:18px;font-weight:800;margin:3mm 0 1mm}.slip-small{font-size:11px;color:#333}.slip-time{display:flex;align-items:center;gap:2mm;flex-wrap:wrap;border-bottom:1px solid #eee;padding:2.5mm 0}.time-label{font-size:15px;font-weight:700}.dose-icons{font-size:25px;line-height:1.25}.dose-value{font-size:15px;font-weight:700}.slip-food{font-size:16px;font-weight:700;margin:3mm 0}.slip-duration{font-size:13px;font-weight:700}.empty-warning{font-size:12px;font-weight:700}@media print{@page{size:A4 portrait;margin:10mm}body{margin:0}.print-help{display:none}}
+.slip{min-height:80mm}.slip-name{font-size:20px}.slip-time{display:block;border-top:1px dashed #555;border-bottom:0;padding:3mm 0}.time-line,.quantity-line{display:flex;align-items:center;gap:2mm}.time-label{font-size:17px}.quantity-line{margin-top:1.5mm}.dose-icons{font-size:27px}.dose-value{font-size:16px}.slip-food{border-top:1px dashed #555;padding-top:3mm}.food-icons{font-size:25px}.food-label{font-size:15px;margin-top:1mm}.slip-duration{border-top:1px dashed #555;padding-top:2mm}
+
+.slip-original{border-top:1px solid #555;margin-top:8px;padding-top:6px;font:10px/1.4 system-ui,sans-serif;color:#000;overflow-wrap:anywhere}
+
+/* Monochrome vector pictograms for screen and print */
+.vector-icon{display:inline-flex;width:25px;height:25px;vertical-align:middle;flex:none;color:#000}.vector-icon svg{width:100%;height:100%}.time-line{display:flex;align-items:center;gap:6px}.dose-icons,.food-icons{display:inline-flex;align-items:center;gap:3px}.dose-icons .vector-icon{width:27px;height:27px}.food-icons .vector-icon{width:27px;height:27px}.slip{color:#000;background:#fff}.slip-small,.slip-top,.slip-original{color:#000}
+
+.food-illustration{display:block;width:100%;max-width:260px;height:auto;object-fit:contain;margin:2px 0 5px}
+
+/* Three-column slip, following the doctor's sketch */
+.dose-table{border-top:1px solid #222;margin-top:8px}.dose-table-row{display:grid;grid-template-columns:1fr 1fr 1fr;border-bottom:1px solid #222;break-inside:avoid}.dose-cell{min-width:0;min-height:58px;padding:5px 3px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:3px}.dose-cell+.dose-cell{border-left:1px solid #222}.dose-cell .time-label,.dose-cell .food-label,.dose-cell .dose-value{font-size:12px;line-height:1.25;overflow-wrap:anywhere}.dose-cell .dose-icons{display:flex;flex-wrap:wrap;justify-content:center;gap:1px}.dose-cell .dose-icons .vector-icon{width:20px;height:20px}.slip-food-image{padding:5px 0;border-bottom:1px solid #777}.slip-food-image .food-illustration{width:100%;max-width:260px;margin:auto}.slip-duration{margin-top:8px}
+
+.food-sequence{display:flex;align-items:center;justify-content:center;gap:4px;width:100%}.food-scene{display:block;width:40%;height:auto;opacity:.72}.sequence-arrow{font:700 30px/1 Arial,sans-serif;color:#111;flex:none}.dose-cell .dose-icons .vector-icon{width:29px;height:29px;color:#000}.dose-cell .dose-value{font-size:15px;color:#000}.dose-cell .vector-icon svg{stroke-width:3.5}.time-cell .vector-icon{opacity:.72}
+
+/* Approved sample layout: larger readable text, compact rows, separate quantity spacing */
+.slips{grid-template-columns:repeat(2,minmax(0,1fr));gap:5mm}.dose-table-row{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr) minmax(0,1.3fr)}.dose-cell{min-height:70px;gap:3px;padding:4px 2px}.dose-cell .time-label{font-size:13px;line-height:1.25}.dose-cell .food-label,.dose-cell .dose-value{font-size:14px;line-height:1.25}.time-cell .vector-icon{width:37px;height:37px;opacity:1}.dose-cell .dose-icons{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:3px;margin:0 0 6px;max-width:100%}.dose-picture{display:block;object-fit:contain;width:31px;height:31px;flex:0 0 31px}.slip-food-image{padding:6px 0;border-bottom:1px dashed #777}.slip-food-image .food-illustration{display:block;width:100%;max-width:none;height:auto;margin:0 auto}.food-caption{text-align:center;font-size:14px;line-height:1.25;font-weight:700;padding:2px 0}.slip-duration{display:flex;align-items:center;gap:7px;padding:6px 0;font-size:14px}.slip-duration .vector-icon{width:25px;height:25px}.slip-original{font-size:12px;line-height:1.4}.slip-small{font-size:13px}.slip{min-height:0}
+
+/* Interval reminder only; no automatic alarm is created. */
+.slip-alarm{display:flex;align-items:center;gap:6px;font-size:13px;line-height:1.35;font-weight:700;margin:5px 0}.slip-alarm .vector-icon{width:23px;height:23px;flex:none}
+
+/* Keep compact two-column slips without stretching short cards to match taller neighbours. */
+.slips{align-items:start}.prn-condition{font-size:14px;font-weight:700;margin:4px 0}.slip .quantity-line .dose-picture{width:31px;height:31px;object-fit:contain}
+
+/* Pack independent slips into two columns; avoid grid-row fragmentation and extra paper. */
+.slips{display:block;columns:2;column-gap:5mm}.slip{display:inline-block;vertical-align:top;width:100%;break-inside:avoid;page-break-inside:avoid;margin:0 0 5mm;min-height:0}
+@media print{.print-title,.paper-warning{display:none}}
+
+/* One extra audio card, separate from the approved medicine slips. */
+.qr-include{display:flex;align-items:center;gap:8px;margin:10px 0;font-size:12px;line-height:1.4}.qr-include input{width:16px;height:16px;flex:none}.audio-qr-slip{text-align:center;color:#000;background:#fff}.audio-qr-heading{font-size:18px;line-height:1.35;font-weight:800}.audio-qr-sub{font-size:14px;font-weight:700;margin:3px 0}.audio-qr-image{display:flex;justify-content:center;align-items:center}.audio-qr-image svg{display:block;width:38mm;height:38mm;max-width:100%;background:#fff}.audio-qr-foot{font-size:12px;line-height:1.4;margin-top:3px}
+
+/* Full-size A4 packing: use the real card heights; never scale medicine text. */
+.slips.print-paginated{display:block;columns:auto}
+.print-page{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:5mm;align-items:start;break-after:page;page-break-after:always}
+.print-page:last-child{break-after:auto;page-break-after:auto}
+.print-column{min-width:0}.print-column .slip{display:block;width:100%;margin:0 0 5mm}
+.print-column .slip:last-child{margin-bottom:0}

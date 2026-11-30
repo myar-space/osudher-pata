@@ -1,0 +1,42 @@
+/* Navigation and the last-synced QR panel, shared by web and extension. */
+.workspace-nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:20px}.workspace-nav a{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:8px 15px;border:1px solid #d4e8d8;border-radius:12px;background:#fff;color:#315e46;font-size:12px;font-weight:700;line-height:1.2;text-decoration:none;box-shadow:0 2px 6px #23543808;transition:background .16s,border-color .16s,transform .16s}.workspace-nav a:hover{background:#ebf7ed;border-color:#a7d4b1;transform:translateY(-1px)}.workspace-nav a:focus-visible,#last-qr-toggle:focus-visible{outline:3px solid #76b98b;outline-offset:2px}
+#last-qr-area{margin-top:16px;border:1px solid #d9eadd;border-radius:14px;background:#fff;overflow:hidden}#last-qr-area[hidden]{display:none}#last-qr-toggle{width:100%;display:flex;justify-content:space-between;align-items:center;text-align:left;padding:14px 15px;text-decoration:none;font-size:13px;font-weight:700;color:#245a3d}.last-qr-chevron{transition:transform .15s;color:#4a9468}#last-qr-toggle[aria-expanded="true"] .last-qr-chevron{transform:rotate(180deg)}#last-qr-view{padding:0 16px 16px;text-align:center;border-top:1px solid #edf4ee}#last-qr-view[hidden]{display:none}#last-qr-view .description{font-size:12px;text-align:left}#last-qr-image{width:min(190px,85%);margin:14px auto;background:#fff;padding:9px;border:1px solid #e0eee3;border-radius:11px}#last-qr-image svg{display:block;width:100%;height:auto}#last-qr-open{display:inline-block;color:#23845a;font-size:12px;font-weight:700;text-decoration:none}
+@media(max-width:500px){.workspace-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.workspace-nav a{padding:8px 7px;text-align:center}}
+.field-import{width:100%;margin-top:8px;justify-content:space-between!important;padding-left:14px;padding-right:14px}.rx-fields .status:empty{display:none}.rx-fields .status:not(:empty){margin:6px 0;font-size:11px}.workspace-nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin-top:15px}.workspace-nav a{min-height:35px;padding:7px 3px;font-size:10px;border-radius:10px}
+
+/* Extension import actions stand out while staying inside the green theme. */
+#sample[hidden]{display:none!important}
+#import.field-import,#import-advice.field-import{background:linear-gradient(115deg,#16754c,#269c64)!important;border:1px solid #218154!important;color:#fff!important;box-shadow:0 4px 12px #20794d26;font-weight:700;transition:filter .15s,transform .15s}
+#import.field-import:hover,#import-advice.field-import:hover{filter:brightness(.94);transform:translateY(-1px)}
+#import.field-import:focus-visible,#import-advice.field-import:focus-visible{outline:3px solid #85cba1;outline-offset:3px}
+
+.manual-draft{margin:12px 0;padding:12px;border:1px solid #dcebe0;border-radius:12px;background:#f9fcf9}.manual-draft #prepare{width:100%;color:#32674a}.manual-draft .manual-help{font-size:11px;line-height:1.5;text-align:left;margin:7px 2px 0;color:#70897a}.manual-draft:has(#prepare[hidden]){display:none}.manual-draft #prepare:disabled{opacity:.5;cursor:not-allowed}
+/* Center compact import actions directly beneath their respective fields. */
+#import.field-import,#import-advice.field-import{display:flex!important;width:fit-content;max-width:100%;min-height:38px;margin:9px auto 0;padding:8px 19px;justify-content:center!important;gap:10px;text-align:center;font-size:12px;line-height:1.3}
+
+/* Primary actions match the Allow microphone button. */
+#local-ai-draft[hidden]{display:none!important}
+#import.field-import,#import-advice.field-import,#audio-new-link,#ai-draft,#clean-local,#prepare,#preview,#print,#sync-now,#finish-session{background:#236b4d!important;color:#fff!important;border:1px solid #236b4d!important;border-radius:9px!important;box-shadow:none!important;font-weight:750!important}
+#import.field-import:hover:not(:disabled),#import-advice.field-import:hover:not(:disabled),#audio-new-link:hover:not(:disabled),#ai-draft:hover:not(:disabled),#clean-local:hover:not(:disabled),#prepare:hover:not(:disabled),#preview:hover:not(:disabled),#print:hover:not(:disabled),#sync-now:hover:not(:disabled),#finish-session:hover:not(:disabled){background:#19543b!important;border-color:#19543b!important;filter:none}
+#import.field-import:focus-visible,#import-advice.field-import:focus-visible,#audio-new-link:focus-visible,#ai-draft:focus-visible,#clean-local:focus-visible,#prepare:focus-visible,#preview:focus-visible,#print:focus-visible,#sync-now:focus-visible,#finish-session:focus-visible{outline:3px solid #8abfa4;outline-offset:3px}
+#import.field-import:disabled,#import-advice.field-import:disabled,#audio-new-link:disabled,#ai-draft:disabled,#clean-local:disabled,#prepare:disabled,#preview:disabled,#print:disabled,#sync-now:disabled,#finish-session:disabled{opacity:.5;cursor:not-allowed}
+/* Match the original medicine text boxes to their alternating review cards. */
+#editors > .editor:nth-child(odd) .source{background:#e1efe6!important;border:2px solid #5f9675!important;color:#263f30!important;border-radius:8px!important;padding:10px!important}
+#editors > .editor:nth-child(even) .source{background:#e5e7f5!important;border:2px solid #7c87b4!important;color:#303a55!important;border-radius:8px!important;padding:10px!important}
+#audio-print-qr{background:#236b4d!important;color:#fff!important;border:1px solid #236b4d!important;border-radius:9px!important;font-weight:750!important;box-shadow:none!important}
+#audio-print-qr:hover:not(:disabled){background:#19543b!important;border-color:#19543b!important}
+#audio-print-qr:disabled{opacity:.5;cursor:not-allowed}
+#audio-print-qr:focus-visible{outline:3px solid #8abfa4;outline-offset:3px}
+/* Secondary QR print action: soft mint with dark green lettering. */
+#audio-print-qr{background:#d9f0df!important;color:#205b42!important;border:1px solid #b4dfbf!important;border-radius:7px!important;box-shadow:0 3px 9px rgba(36,105,62,.10)!important}
+#audio-print-qr:hover:not(:disabled){background:#c9e9d1!important;border-color:#9fd4aa!important}
+/* A consistent left-aligned introduction, with compact centered import actions. */
+.workspace-intro{text-align:left!important;padding:24px 0 22px!important}
+.workspace-intro .workspace-kicker{margin:0!important}
+.workspace-intro h1{max-width:none!important;margin:10px 0 5px!important;text-align:left!important;line-height:1.2!important}
+.workspace-intro p{max-width:none!important;margin:0!important;text-align:left!important}
+.workspace-nav{width:100%;margin:18px 0 0!important;grid-template-columns:repeat(4,minmax(0,1fr))}
+.rx-fields #import.field-import,.rx-fields #import-advice.field-import{margin:10px auto 0!important;justify-content:center!important;text-align:center!important}
+/* Medium green, retaining strong contrast for white button labels. */
+#import.field-import,#import-advice.field-import,#audio-new-link,#ai-draft,#clean-local,#prepare,#preview,#print,#sync-now,#finish-session{background:#327e59!important;border-color:#327e59!important;color:#fff!important}
+#import.field-import:hover:not(:disabled),#import-advice.field-import:hover:not(:disabled),#audio-new-link:hover:not(:disabled),#ai-draft:hover:not(:disabled),#clean-local:hover:not(:disabled),#prepare:hover:not(:disabled),#preview:hover:not(:disabled),#print:hover:not(:disabled),#sync-now:hover:not(:disabled),#finish-session:hover:not(:disabled){background:#286a49!important;border-color:#286a49!important}

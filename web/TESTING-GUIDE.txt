@@ -1,0 +1,11 @@
+OSUDHER PATA — WEB APP TEST STEPS
+
+Fictional data only. The project is experimental and is not for clinical use.
+1. Serve the extracted directory on HTTPS or localhost and open it in Chrome. Enter a fictional medicine instruction or import a text-based PDF; image-only scans are not supported.
+2. On a supported device, expand On-device AI, check availability and choose Import and prepare with AI. Allow a model download if needed. Check the original and review each generated field. The latest expanded local-dose extraction was tested using simulated AI responses; verify it with the actual local model on the target device.
+3. For the cloud-enabled option, remove identifying information, confirm the text review and consent to the request. Check the result's source: PREFER_ON_DEVICE can use either device or cloud. Cloud processing is not automatic without this approval.
+4. Preview the reviewed slips. Print A4 is enabled after a valid preview; edits invalidate the preview.
+5. Record and save fictional audio, create a QR, then complete the final review and choose Sync now. Wait for the successful sync message. Scan the QR on a phone, play audio and ask about the reviewed text. Audio is not an AI source. Save for later is local until uploaded.
+6. If local AI is unavailable, use the cloud-enabled option with consent or prepare drafts manually. Do not guess missing units, timing or duration.
+
+The user reported local AI, cloud AI, chat and phone QR working on their devices in an earlier tested build. Test the exact submitted build on the target device. Avoid disclosing QR tokens, App Check debug tokens or real patient information. Anyone with a QR link can access its session.

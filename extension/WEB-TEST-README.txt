@@ -1,0 +1,1 @@
+This package is the Chrome extension. For extension installation, selected-text import, hybrid AI and sync instructions, see EXTENSION-TEST-README.txt and TESTING-GUIDE.txt. PDF import belongs to the separately supplied web app, not this extension.

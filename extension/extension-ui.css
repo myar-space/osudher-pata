@@ -1,0 +1,16 @@
+/* Compact side-panel styling; all workflow states and safety gates remain intact. */
+:root{color-scheme:light;--forest:#194b38;--green:#28885a;--soft:#f3f8f3;--border:#dcebe0}
+body{background:#f6f9f5;color:#243d31}
+.app{max-width:620px;padding:0 14px 34px}
+.header{min-height:64px;padding:8px 0;border-bottom:1px solid #e2ece3;gap:8px}
+.brand-home{min-width:0}.brand-icon{border-radius:12px}.brand strong{font-size:14px}.brand span{font-size:10px}
+.workspace-reload{font-size:9px!important;padding:5px 8px!important;letter-spacing:.05em}
+.how-link{font-size:11px;white-space:nowrap}
+.workspace-intro{padding:22px 2px 17px}.workspace-intro h1{font-size:26px;line-height:1.2;letter-spacing:-.035em;margin:11px 0 8px}.workspace-intro p{font-size:12px;line-height:1.5;margin:0}.workspace-kicker{font-size:9px;letter-spacing:.11em}
+.workspace-nav{display:flex;gap:5px;flex-wrap:wrap;margin-top:15px}.workspace-nav a{font-size:10px;padding:6px 9px;background:#fff;border:1px solid var(--border);border-radius:99px;text-decoration:none;color:#436b55}
+.card{border:1px solid var(--border);border-radius:16px;margin-bottom:12px;box-shadow:0 5px 18px #1b503309}.rx-card{padding:0}.rx-heading{padding:17px 17px 14px}.rx-title h1,.section-head h2,.finish-card h2{font-size:17px}.rx-title p,.description,.rx-help{font-size:12px;line-height:1.55}
+.step{width:27px;height:27px;border-radius:9px;font-size:10px}.rx-demo{font-size:9px}.rx-import{margin:14px 14px 0;padding:14px;background:#f2f8f2;border-radius:13px}.rx-import-head h2{font-size:15px}.rx-help{margin:8px 0 12px}.rx-kicker{font-size:9px;letter-spacing:.1em}.rx-sample{font-size:11px}
+#import,#import-advice{display:inline-flex!important;align-items:center;justify-content:center;gap:8px}.rx-import-button{width:100%}.rx-fields{padding:17px 15px 8px}.rx-label-row label{font-size:12px;font-weight:700}.rx-label-row span{font-size:10px}.rx-fields textarea{font-size:13px;line-height:1.5;border-radius:10px;padding:12px}.rx-review{margin:9px 14px 0!important;padding:12px!important}.rx-review label,.sync-review label{font-size:11px;line-height:1.5}.rx-privacy{margin:9px 15px 16px!important;line-height:1.5}
+.card:not(.rx-card){padding:18px 16px}.section-head{margin-bottom:8px}.ai-options{padding:12px;border-radius:13px;background:#f5faf5}.ai-options>summary{font-size:13px}.ai-options-intro,.ai-option-note{font-size:11px;line-height:1.55}.ai-option{border-radius:11px;padding:12px}.ai-option summary{font-size:12px}.ai-option-tag{font-size:9px}.ai-option .secondary{width:100%}
+.secondary,.primary-action{min-height:41px;font-size:12px;border-radius:99px}.primary-action{background:linear-gradient(135deg,#4bb978,#23885a)}.status{font-size:11px;line-height:1.55;overflow-wrap:anywhere}.editor{padding:14px;border-radius:13px}.finish-card{background:#f4f9f4}.finish-actions{gap:8px}.app>footer{margin-top:24px;font-size:11px}.welcome-dialog{max-width:420px}.welcome-content{padding:22px}.welcome-steps small,.welcome-note p{line-height:1.5}
+@media(max-width:400px){.app{padding:0 10px 30px}.card:not(.rx-card){padding:16px 13px}.workspace-intro h1{font-size:24px}.header .brand span{display:none}}

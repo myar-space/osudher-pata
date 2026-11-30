@@ -1,0 +1,14 @@
+/* Side-panel refinement: compact navigation and card hierarchy, no logic changes. */
+body{background:#f7faf7}
+.app{padding:0 14px 32px;max-width:620px}
+.header{min-height:62px;border-bottom:1px solid #e4eee6;display:flex;align-items:center;gap:8px}
+.header .brand-home{margin-right:auto}.header .brand-icon{background:#e5f3e8;color:#258154;width:34px;height:34px;border-radius:11px}
+.header .brand strong{font-size:14px;letter-spacing:-.02em}.header .brand span{font-size:10px;color:#7b9484}
+.header .workspace-reload{display:flex;align-items:center;justify-content:center;width:31px;height:31px;min-width:31px;padding:0!important;border:1px solid #dceae0;border-radius:10px;background:#fff;color:#438060;font-size:17px!important;line-height:1}
+.header .how-link{background:#eef6ef;color:#32654a;border:0;border-radius:10px;font-size:11px;font-weight:700;padding:9px 11px}
+.workspace-intro{padding:18px 0 15px}.panel-greeting{display:flex;align-items:center;justify-content:space-between;gap:12px}.workspace-intro .workspace-kicker{font-size:9px;letter-spacing:.13em;color:#719580;font-weight:800}
+.workspace-intro h1{font-size:21px;line-height:1.25;letter-spacing:-.025em;margin:5px 0 3px;color:#194b38}.workspace-intro p{font-size:12px;color:#799084;margin:0}.panel-mark{display:grid;place-items:center;width:39px;height:39px;border-radius:13px;background:#e8f5e9;color:#339b63;font-size:23px}
+.workspace-nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin-top:15px}.workspace-nav a{text-align:center;padding:7px 3px;font-size:10px;font-weight:700;background:#fff;border:1px solid #dfece1;border-radius:9px;color:#517461;white-space:nowrap}
+.card{border-radius:15px;background:white;margin-bottom:11px;box-shadow:0 3px 14px #254d3308}.rx-heading{padding:15px}.rx-title h1,.section-head h2,.finish-card h2{font-size:16px}.rx-title p{font-size:11px;margin-top:3px}.rx-import{margin:0 12px 0;padding:13px;background:#f5faf5}.rx-import-head h2{font-size:14px}.rx-kicker{font-size:9px}.rx-help{font-size:11px;line-height:1.5}.rx-fields{padding:15px 13px 5px}.rx-fields textarea{min-height:78px}.rx-review{margin:8px 12px 0!important}.rx-privacy{margin:8px 13px 14px!important}
+.card:not(.rx-card){padding:16px 14px}.section-head .step{width:27px;height:27px}.ai-options{padding:11px}.ai-option{margin-top:7px}.ai-option-note{margin:8px 0}.ai-options-intro{margin:8px 0}.primary-action,.secondary{min-height:40px}.finish-actions{display:flex;flex-wrap:wrap;gap:7px}.finish-actions button{flex:1 1 140px}.app>footer{margin-top:20px;padding-top:14px}
+@media(max-width:400px){.app{padding:0 11px 28px}.workspace-intro h1{font-size:20px}.header .brand span{display:block}.workspace-nav a{font-size:10px}}

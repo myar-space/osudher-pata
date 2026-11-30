@@ -1,0 +1,23 @@
+/* Earlier web-inspired visual hierarchy; workflow remains unchanged. */
+body{background:#f4f8f4}
+.app{max-width:540px;padding:0 14px 38px}
+.workspace-intro{text-align:center!important;padding:28px 0 24px!important}
+.panel-greeting{justify-content:center;text-align:center}
+.panel-mark{display:none}
+.workspace-intro .workspace-kicker{display:inline-flex;margin:0!important;padding:7px 11px;border:1px solid #dfecdf;border-radius:999px;background:#f4faf4;letter-spacing:.08em;color:#668e76;font-size:9px}
+.workspace-intro h1{font-size:27px!important;line-height:1.12!important;letter-spacing:-.04em;margin:14px 0 8px!important;text-align:center!important}
+.workspace-intro h1 span{color:#34845a}
+.workspace-intro p{text-align:center!important;margin:0 auto!important;font-size:12px;line-height:1.5;color:#71887a}
+.workspace-nav{margin-top:19px!important;gap:6px}
+.workspace-nav a{min-height:38px;border-radius:12px;background:#fff;border-color:#d5e9d9;box-shadow:0 2px 7px #214b310a;color:#426c53}
+.card{border-color:#dcebe0;border-radius:16px;box-shadow:0 7px 22px #28543b0c}
+.rx-import,.ai-options,.audio-link-box,.finish-card{background:#f4f9f4;border-color:#e0eee1}
+#import.field-import,#import-advice.field-import,#audio-new-link,#ai-draft,#clean-local,#prepare,#preview,#print,#sync-now,#finish-session{background:linear-gradient(135deg,#347c53,#226849)!important;border:1px solid #2b7550!important;color:white!important;border-radius:12px!important;box-shadow:0 4px 11px #22684920!important}
+#import.field-import:hover:not(:disabled),#import-advice.field-import:hover:not(:disabled),#audio-new-link:hover:not(:disabled),#ai-draft:hover:not(:disabled),#clean-local:hover:not(:disabled),#prepare:hover:not(:disabled),#preview:hover:not(:disabled),#print:hover:not(:disabled),#sync-now:hover:not(:disabled),#finish-session:hover:not(:disabled){background:linear-gradient(135deg,#2b704a,#1d5a3e)!important;transform:none}
+#import.field-import,#import-advice.field-import{width:fit-content;max-width:100%;margin:10px auto 0!important;min-height:38px;padding:8px 18px}
+#audio-print-qr{background:#d9f0df!important;color:#205b42!important;border:1px solid #b4dfbf!important;border-radius:7px!important}
+@media(max-width:340px){.workspace-intro h1{font-size:24px!important}.workspace-nav{gap:4px}.workspace-nav a{font-size:9px}}
+
+/* Match the separate QR print button. */
+#finish-session.secondary{background:#d9f0df!important;color:#205b42!important;border:1px solid #b4dfbf!important;border-radius:7px!important;box-shadow:0 3px 9px rgba(36,105,62,.10)!important}
+#finish-session.secondary:hover:not(:disabled){background:#c9e9d1!important;border-color:#9fd4aa!important}

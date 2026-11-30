@@ -1,0 +1,50 @@
+/* Shared website visual language. Printed slip and pictograms are not affected. */
+@font-face{font-family:OsudherBengali;src:url('/noto-bengali.ttf') format('truetype');font-style:normal;font-weight:100 900;font-display:swap;unicode-range:U+0964-0965,U+0980-09FF,U+200C-200D,U+25CC}
+body{font-family:OsudherBengali,"Noto Sans Bengali","Hind Siliguri","Bangla Sangam MN",system-ui,sans-serif;background:#f8f9f5;color:#183c30}
+button,textarea{font-family:inherit}
+a:focus-visible,button:focus-visible,textarea:focus-visible{outline:3px solid #347b56;outline-offset:3px}
+.lang button{min-height:40px;cursor:pointer}
+.voice-icon{background:#e6efe5;color:#28604a}
+.lead{color:#52695a}.callout p,.hint,.step p,.section-head p,.footer{color:#52695a}.number{color:#526e5d}
+.scan-action,.story-button,#stop-scanner{min-height:44px}.scan-action,.story-button{transition:background-color .15s ease}.scan-action:hover{background:#24644b}.story-button:hover{background:#f1f7f0}
+#scanner{background:#fff;border-color:#d6e5d9}#scanner-status{color:#344f40}
+body:has(> header) header{border-color:#e0e8df}body:has(> header) .tag{color:#36674b}body:has(> header) .note,body:has(> header) .references ol{color:#52695a}
+.card{box-sizing:border-box;box-shadow:0 12px 36px #1a392511}.card .top{flex-wrap:wrap}.card a:focus-visible{border-radius:3px}
+@media(max-width:480px){.story-button{margin-left:0}.card{margin:0 auto;padding:22px}body:has(> .card){padding:16px}.brand small{font-size:10px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+/* Conversation is kept only in page memory; each answer stays beside its question. */
+.conversation-turn+.conversation-turn{border-top:1px solid #e2e9e2;margin-top:15px;padding-top:15px}.conversation-turn .chat-quote{font-size:12px;line-height:1.65;color:#52695a;margin:8px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}.conversation-turn .chat-quote:empty{display:none}.ask-feedback{color:#80502f;font-size:13px;margin:0 0 8px}.ask-feedback:empty{display:none}.ask-actions span#ask-tip{line-height:1.5}
+
+/* Readable source text is primary; names retain the prescription spelling. */
+.conversation-turn .chat-quote{font-size:15px;color:#243d31;line-height:1.65}.chat-verified-names{font-size:15px;font-weight:700;line-height:1.5;color:#174e3c;margin:10px 0}
+
+/* Preserve readable line breaks in direct time-list answers. */
+.chat-answer{white-space:pre-line}
+
+/* Source is secondary to the answer, while keeping it legible. */
+.conversation-turn .chat-quote{font-size:12px;line-height:1.65;color:#60766b;white-space:pre-wrap;overflow-wrap:anywhere;margin-top:9px}
+
+/* Chrome extension companion section; the core patient and web experiences are unchanged. */
+.extension-feature{display:flex;gap:22px;align-items:flex-start;max-width:1050px;margin:24px auto;padding:30px 34px;background:#f2f8f3;border:1px solid #d7e8da;border-radius:22px;box-shadow:0 10px 28px rgba(33,83,54,.05)}
+.extension-feature-icon{flex:none;display:grid;place-items:center;width:54px;height:54px;border-radius:16px;background:#daefdf;color:#24704d;font-size:26px}
+.extension-feature-copy{max-width:790px}.extension-feature-kicker{font-size:11px;font-weight:800;letter-spacing:.07em;color:#528066}.extension-feature h2{margin:8px 0 10px;font-size:clamp(22px,2.5vw,30px);line-height:1.3;color:#1f4937}.extension-feature p{line-height:1.7;color:#526e5b;margin:0 0 12px}.extension-details{margin:14px 0 10px;padding:12px 16px;background:#fff;border:1px solid #d9e9dd;border-radius:12px;color:#286147}.extension-details summary{cursor:pointer;font-size:14px;font-weight:700}.extension-details p{margin:10px 0 0;font-size:14px}.extension-feature .extension-note{margin:8px 0 0;font-size:12px;color:#607c69}
+@media(max-width:640px){.extension-feature{margin:18px 16px;padding:22px 20px;gap:14px;border-radius:17px}.extension-feature-icon{width:42px;height:42px;border-radius:13px;font-size:20px}.extension-feature h2{font-size:21px}.extension-feature p{font-size:14px}}
+/* Real interface imagery, arranged as a side-by-side product mockup. */
+.extension-feature{max-width:1100px;display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);gap:38px;align-items:center;padding:40px;background:linear-gradient(135deg,#f4faf5,#eef5f1);overflow:hidden}
+.extension-feature-copy{min-width:0}.extension-visual{min-width:0}.extension-browser{position:relative;height:330px;background:#fff;border:1px solid #d2e0d6;border-radius:15px;overflow:hidden;box-shadow:0 14px 35px rgba(32,75,48,.14)}
+.extension-browser-bar{height:31px;display:flex;gap:5px;align-items:center;padding:0 11px;border-bottom:1px solid #dfebe2;background:#f9fcf9}.extension-browser-bar span{width:7px;height:7px;border-radius:50%;background:#b9cfc0}.extension-browser-bar b{font-size:9px;letter-spacing:.09em;font-weight:750;color:#829c8b;margin-left:8px}
+.extension-rx-shot{display:block;width:100%;height:calc(100% - 31px);object-fit:cover;object-position:top left}.extension-panel-shot{position:absolute;top:31px;right:0;width:41%;height:calc(100% - 31px);overflow:hidden;background:#f5faf6;border-left:1px solid #d7e5dc;box-shadow:-8px 0 22px rgba(29,75,46,.11)}.extension-panel-bar{height:34px;display:flex;align-items:center;gap:6px;padding:0 9px;color:#28583d;font-size:10px;font-weight:750;background:#fff;border-bottom:1px solid #e5eee7}.extension-panel-bar span{color:#258254}.extension-panel-bar small{margin-left:auto;font-size:7px;color:#75927d}.extension-panel-shot img{display:block;width:100%;height:auto}.extension-visual-caption{font-size:11px!important;color:#718b79!important;line-height:1.5!important;margin:10px 3px 0!important}
+@media(max-width:760px){.extension-feature{grid-template-columns:1fr;gap:22px;padding:24px}.extension-browser{height:300px}}
+@media(max-width:440px){.extension-feature{padding:20px}.extension-browser{height:245px}.extension-panel-shot{width:44%}}
+/* Floating excerpts from the fictional prescription and real review interface. */
+.extension-floating-scene{height:300px;position:relative;display:block;border-radius:22px;background:radial-gradient(ellipse at 53% 54%,#d8eee0 0%,#eef8f1 62%,transparent 75%)}
+.extension-rx-float,.extension-review-float{position:absolute;background:white;border:1px solid #dfebe2;border-radius:15px;overflow:hidden;box-shadow:0 20px 42px rgba(31,80,49,.16),0 5px 12px rgba(31,80,49,.07)}
+.extension-rx-float{width:68%;left:0;top:48px;transform:rotate(-3deg);animation:rx-float 7s ease-in-out infinite}
+.extension-review-float{width:48%;right:0;top:98px;transform:rotate(3deg);animation:review-float 7s ease-in-out infinite}
+.float-label{height:36px;padding:0 13px;display:flex;align-items:center;gap:7px;border-bottom:1px solid #e5eee7;color:#658674;font-size:9px;letter-spacing:.09em;font-weight:800;background:white}
+.float-dot{width:8px;height:8px;background:#8bbda0;border-radius:50%}.float-mark{color:#298357;font-size:15px}.extension-rx-float img,.extension-review-float img{display:block;width:100%;height:auto}.extension-rx-float img{padding:16px 12px 20px;background:#fff}.extension-review-float img{padding:6px;background:#fff}
+.extension-link-arrow{position:absolute;z-index:2;left:48%;top:81px;border-radius:50%;width:37px;height:37px;display:grid;place-items:center;color:#fff;font-size:20px;font-weight:700;background:#36875a;box-shadow:0 6px 18px #31774a55}
+@keyframes rx-float{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-7px) rotate(-3deg)}}
+@keyframes review-float{0%,100%{transform:translateY(0) rotate(3deg)}50%{transform:translateY(7px) rotate(3deg)}}
+@media(prefers-reduced-motion:reduce){.extension-rx-float,.extension-review-float{animation:none}}
+@media(max-width:440px){.extension-floating-scene{height:225px}.extension-rx-float{top:30px}.extension-review-float{top:68px}.extension-link-arrow{top:57px;width:32px;height:32px}.float-label{height:30px;padding:0 8px;font-size:8px}}

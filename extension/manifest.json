@@ -1,0 +1,41 @@
+{
+  "manifest_version": 3,
+  "name": "Osudher Pata \u2014 clinician side panel",
+  "version": "0.83.2",
+  "description": "Import selected prescription text and prepare reviewed medicine slips.",
+  "permissions": [
+    "sidePanel",
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "side_panel": {
+    "default_path": "index.html"
+  },
+  "action": {
+    "default_title": "Open Osudher Pata",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA1KP+EhB3kA6YXrr/76h6iNb1QcvX9/eAvpWwLncjJI/aDvxIi+Q6aPuqJwAno6zHMa9zMTiyinKqD+CNUuAPMhywmHUGKHwb1L7cCIxNxqm2nbhEXoDvqg9rs9WObQmijoVkn/s3BaB/44MAfcuo5jKAi7qhiM370r9SMo0XwdT1ivQMiKaRaTpnLE21FZsJMO6LX2a0MBhV/iC4i2MH1BI1cQMSWsclLxXpMwgZnRvoCv+ft02UaumxPthypJadQv9CFSWxirVfAme9wcwhw9PNiNn1z1X5M5S5+ItxZFeL7yuJTAeWt9t4rOdrZpApX9a/Sb2rrErECh8kg4imKwIDAQAB",
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'; frame-src https://osudher-audio-pata.vercel.app"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
